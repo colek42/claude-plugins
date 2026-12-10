@@ -10,6 +10,7 @@ Core development philosophy and practices for Cole Kennedy's development workflo
 - **tdd-workflow** - Test-Driven Development best practices and Red-Green-Refactor cycle
 - **tcr-practice** - Test && Commit || Revert - "TDD on steroids" for baby-step programming
 - **no-permission-asking** - Maintain momentum, keep going without unnecessary permission requests
+- **agent-led-gates** - Pass a Pushgate gate: read the signed gate, run and attest what it needs, push, learn from the real answer (no dry run)
 
 ### Commands
 

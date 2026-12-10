@@ -66,7 +66,7 @@ Activate when:
 ## Quality Gates
 
 Before considering work "done":
-- [ ] All tests pass locally and in CI
+- [ ] All tests pass locally and in CI (on a repository behind Pushgate, the push is the gate: see `agent-led-gates`)
 - [ ] Coverage ≥ 90% lines/branches
 - [ ] Error cases are tested
 - [ ] Edge conditions are tested

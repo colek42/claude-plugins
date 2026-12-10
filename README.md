@@ -24,6 +24,7 @@ Core development philosophy and practices.
 - `tdd-workflow` - Test-Driven Development, Red-Green-Refactor cycle
 - `tcr-practice` - Test && Commit || Revert for baby-step programming
 - `no-permission-asking` - Maintain momentum without unnecessary permission requests
+- `agent-led-gates` - Pass a Pushgate gate: read the signed gate, run and attest what it needs, push, learn from the real answer
 
 **Commands:**
 - `/tcr-setup` - Set up TCR for current project
